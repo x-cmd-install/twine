@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,795 · **Forks**: 368 · **Open issues**: 557 · **Contributors**: 176
+- **Stars**: 1,795 · **Forks**: 369 · **Open issues**: 557 · **Contributors**: 176
 
 ## Totals (cumulative)
 
@@ -57,12 +57,30 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-23 | 0 | 1 | 0 | 0 | 0 | 1 |
-| 90d | 2026-09-23 | 0 | 1 | 5 | 2 | 0 | 1 |
-| last180d | 2026-06-25 | 1 | 8 | 7 | 2 | 3 | 10 |
-| 360d | 2025-12-27 | 1 | 31 | 8 | 6 | 3 | 31 |
-| last720d | 2025-01-01 | 3 | 74 | 13 | 23 | 7 | 83 |
+| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-24 | 0 | 1 | 0 | 0 | 0 | 1 |
+| 90d | 2026-09-24 | 0 | 1 | 5 | 2 | 0 | 1 |
+| last180d | 2026-06-26 | 1 | 8 | 7 | 2 | 3 | 10 |
+| 360d | 2025-12-28 | 1 | 31 | 8 | 6 | 3 | 31 |
+| last720d | 2025-01-02 | 3 | 74 | 13 | 23 | 7 | 83 |
+
+## Distribution status
+
+Reported by **124** distros on [repology.org](https://repology.org/project/twine). **32** are ✅ on the latest upstream release, **84** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `7.0.0` | ✅ latest |
+| Debian 14 | `7.0.0` | ✅ latest |
+| Debian 13 | `6.1.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `6.2.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `5.0.0` | ⚠️ outdated |
+| Arch | `7.0.0` | ✅ latest |
+| Homebrew | `7.0.0` | ✅ latest |
+| Fedora rawhide | `7.0.0` | ✅ latest |
+| Nix unstable | `6.2.0` | ⚠️ outdated |
+| Alpine edge | `7.0.0` | ✅ latest |
+| openSUSE Tumbleweed | `6.2.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +91,4 @@ Install metadata for twine lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:42:36Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:44:19Z._
