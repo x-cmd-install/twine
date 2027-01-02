@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,792 · **Forks**: 369 · **Open issues**: 561 · **Contributors**: 177
+- **Stars**: 1,792 · **Forks**: 370 · **Open issues**: 561 · **Contributors**: 177
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 630 · **Open PRs**: 14 · **Closed issues**: 519 · **Open issues**: 42 · **Commits**: 1388
+- **Releases**: 17 · **Merged PRs**: 630 · **Open PRs**: 16 · **Closed issues**: 520 · **Open issues**: 41 · **Commits**: 1388
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 0 | 2 | 1 | 0 |
-| last60d | 2026-11-02 | 0 | 1 | 0 | 2 | 1 | 1 |
-| 90d | 2026-10-03 | 0 | 1 | 1 | 4 | 1 | 1 |
-| last180d | 2026-07-05 | 1 | 8 | 7 | 4 | 4 | 10 |
-| 360d | 2026-01-06 | 1 | 31 | 8 | 8 | 4 | 31 |
-| last720d | 2025-01-11 | 3 | 73 | 11 | 25 | 8 | 77 |
+| 30d | 2026-12-03 | 0 | 0 | 2 | 3 | 0 | 0 |
+| last60d | 2026-11-03 | 0 | 1 | 2 | 3 | 0 | 1 |
+| 90d | 2026-10-04 | 0 | 1 | 3 | 5 | 0 | 1 |
+| last180d | 2026-07-06 | 1 | 8 | 9 | 5 | 3 | 10 |
+| 360d | 2026-01-07 | 1 | 31 | 10 | 9 | 3 | 31 |
+| last720d | 2025-01-12 | 3 | 73 | 13 | 26 | 7 | 77 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for twine lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:52:00Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:26:11Z._
